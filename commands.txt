@@ -1,0 +1,5 @@
+# to run the dashboard
+streamlit run app/app.py
+
+# installing the requirement.txt
+pip install -r requirements.txt
